@@ -5,7 +5,7 @@ theme:
 
 nav:
   - Home: 'index.md'
-  - '导论':'Intro.md'
+  - '导论': 'Intro.md'
   - '综述': 'Outline.md'
   - '研究方法': 'Methods.md'
   - '研究发现': 'Discovery.md'
