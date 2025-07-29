@@ -9,5 +9,8 @@ nav:
   - '综述': 'Outline.md'
   - '研究方法': 'Methods.md'
   - '研究发现': 'Discovery.md'
-  - '行动建议': 'Solutions.md'
-
+  - '针对学生主体的行动建议': 'stu_stu_Solutions.md'
+  - '针对大学机构的行动建议': 'uni_stu_Solutions.md'
+  - '研究局限': 'Defaults.md'
+  - '未来展望': 'Future.md'
+  - '参考文献': 'References.md'
