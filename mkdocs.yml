@@ -1,10 +1,13 @@
 site_name: Meritocracy
 theme:
   name: 'material'
+  language: zh
+  features:
+    - navigation.footer
 
 
 nav:
-  - Home: 'index.md'
+  - 报告首页: 'index.md'
   - '导论': 'Intro.md'
   - '综述': 'Outline.md'
   - '研究方法': 'Methods.md'
