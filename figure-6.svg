@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 294" width="660" height="294" role="img" aria-labelledby="title desc">
+  <title id="title">图 6　三类学生在问卷样本中的占比</title>
+  <desc id="desc">问卷聚类分析，A 类占 52.6%，B 类占 36.8%，C 类占 10.5%。按本节文字整理。</desc>
+  <rect width="660" height="294" rx="4" fill="#fff"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" fill="#142f49">
+    <text x="24" y="38" font-size="21" font-weight="600">图 6　三类学生在问卷样本中的占比</text>
+    <g font-size="18">
+      <text x="24" y="93">A 类</text>
+      <text x="24" y="149">B 类</text>
+      <text x="24" y="205">C 类</text>
+      <g fill="#3279a7">
+        <rect x="90" y="71" width="420.8" height="30"/>
+        <rect x="90" y="127" width="294.4" height="30"/>
+        <rect x="90" y="183" width="84" height="30"/>
+      </g>
+      <text x="522.8" y="93">52.6%</text>
+      <text x="396.4" y="149">36.8%</text>
+      <text x="186" y="205">10.5%</text>
+    </g>
+    <path d="M24 236H636" stroke="#d2deea"/>
+    <text x="24" y="269" font-size="16" fill="#4e6276">据本节问卷聚类结果整理，沿用报告所列百分比。有效问卷共 19 份。</text>
+  </g>
+</svg>
